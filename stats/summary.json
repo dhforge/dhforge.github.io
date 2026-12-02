@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:51:38.782Z",
+  "updatedAt": "2026-12-02T02:07:42.973Z",
   "rangeLabel": "최근 30일 방문수",
   "sites": [
     {
@@ -32,16 +32,6 @@
     }
   ],
   "dailySessions": [
-    {
-      "date": "2026-11-01",
-      "sessions": 0,
-      "sites": {
-        "dhforge-tools": 0,
-        "printable-paper-lab": 0,
-        "kids-practice-lab": 0,
-        "study-lab": 0
-      }
-    },
     {
       "date": "2026-11-02",
       "sessions": 0,
@@ -334,6 +324,16 @@
     },
     {
       "date": "2026-12-01",
+      "sessions": 0,
+      "sites": {
+        "dhforge-tools": 0,
+        "printable-paper-lab": 0,
+        "kids-practice-lab": 0,
+        "study-lab": 0
+      }
+    },
+    {
+      "date": "2026-12-02",
       "sessions": 0,
       "sites": {
         "dhforge-tools": 0,
